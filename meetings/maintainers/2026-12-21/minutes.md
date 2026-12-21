@@ -20,8 +20,9 @@
 ## Minutes
 
 Meeting was mainly dedicated to analyze pending issues:
+
 - current CVE reports
-- pending PR
+- pending PRs
 
 In addition to this, main decisions:
 
