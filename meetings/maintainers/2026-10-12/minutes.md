@@ -2,7 +2,7 @@
 
 ## Meeting Details
 
-- **Date:** 2026-10-qw
+- **Date:** 2026-10-12
 - **Time:** 17:30 - 18:30 (CEST)
 
 ## Participants
