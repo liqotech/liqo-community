@@ -26,3 +26,7 @@ Meeting was mainly dedicated to analyze pending issues:
 
 - current CVE reports
 - pending PRs
+
+Furthermore, decided to update governance rules and role members: currently only three maintainers are also owners, but this prevents non-owners to handle properly CVE reports.
+Decided to give "ownership" privileges to all maintainers, as long as the number of maintainers are limited.
+In the coming days Fulvio will updated the GOVERNANCE file, and also the permissions on GitHub.
