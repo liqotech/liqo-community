@@ -13,6 +13,7 @@
 - Fulvio Risso
 
 Missing:
+
 - Francesco Cheinasso
 
 ## Agenda
@@ -22,5 +23,6 @@ Missing:
 ## Minutes
 
 Meeting was mainly dedicated to analyze pending issues:
+
 - current CVE reports
 - pending PRs
